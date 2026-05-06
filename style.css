@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar-logo {
+    width: 150px;
+    height: auto;
+}
+
+.sign-in .signin-button {
+    background-color: #e50914;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.header-content {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-top: 100px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.header-title {
+    margin-top: 150px;
+    font-size: 4em;
+    margin-bottom: 5px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.header-subtopic {
+    font-size: 1.5em;
+    margin-bottom: 40px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.input-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.input-paragraph {
+    font-size: 1.2em;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.email-input {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    padding: 16px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Helvetica, Arial, sans-serif;
+    width: 300px;
+}
+
+.email-input::placeholder {
+    color: rgba(109, 104, 104, 0.7);
+}
+
+.Get-Started-button {
+    background-color: #e50914;
+    color: white;
+    width: 180px;
+    height: 50px;
+    border-style: solid;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: larger;
+    font-weight: bold;
+    border-color: #e50914;
+    font-family: Helvetica, Arial, sans-serif;
+
+}
+
+.hero {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0, rgba(0, 0, 0, 0.5) 60%, rgba(0, 0, 0, 0.9) 100%),
+        url('asset/hero.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.popular-section {
+    margin-top: 0%;
+    text-align: left;
+    background-color: black;
+    color: white;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.section-title {
+    font-size: 1.5em;
+    margin: 20px;
+    margin-bottom: 15px;
+    padding-left: 50px;
+}
+
+.movie-cards {}
